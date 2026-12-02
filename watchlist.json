@@ -1,84 +1,84 @@
 {
-  "generated_at": "2026-12-02T11:33:45.292927Z",
-  "generated_at_mt": "2026-12-02 04:33 MT",
+  "generated_at": "2026-12-02T12:09:37.873015Z",
+  "generated_at_mt": "2026-12-02 05:09 MT",
   "count": 15,
   "tickers": [
     {
-      "symbol": "GTLB",
-      "price": 60.0,
-      "gap_pct": 29.81,
-      "rvol": 0.0,
-      "pre_market_rvol": 0.0,
-      "pre_market_volume": 0,
-      "atr": 2.25,
-      "avg_volume": 2649365,
-      "screener_score": 0.5375
-    },
-    {
       "symbol": "PINS",
-      "price": 21.4,
-      "gap_pct": 6.63,
+      "price": 21.82,
+      "gap_pct": 8.72,
       "rvol": 0.0,
       "pre_market_rvol": 0.0,
       "pre_market_volume": 0,
       "atr": 1.04,
       "avg_volume": 12546335,
-      "screener_score": 0.475
+      "screener_score": 0.5435
+    },
+    {
+      "symbol": "GTLB",
+      "price": 59.9,
+      "gap_pct": 29.6,
+      "rvol": 0.0,
+      "pre_market_rvol": 0.0,
+      "pre_market_volume": 0,
+      "atr": 2.25,
+      "avg_volume": 2649365,
+      "screener_score": 0.5378
     },
     {
       "symbol": "HOOD",
-      "price": 72.36,
-      "gap_pct": 4.4,
+      "price": 72.92,
+      "gap_pct": 5.21,
       "rvol": 0.0,
       "pre_market_rvol": 0.0,
       "pre_market_volume": 0,
       "atr": 4.97,
       "avg_volume": 19104585,
-      "screener_score": 0.404
-    },
-    {
-      "symbol": "SMCI",
-      "price": 24.68,
-      "gap_pct": 3.78,
-      "rvol": 0.0,
-      "pre_market_rvol": 0.0,
-      "pre_market_volume": 0,
-      "atr": 2.35,
-      "avg_volume": 49228795,
-      "screener_score": 0.3823
-    },
-    {
-      "symbol": "LI",
-      "price": 11.83,
-      "gap_pct": -4.67,
-      "rvol": 0.0,
-      "pre_market_rvol": 0.0,
-      "pre_market_volume": 0,
-      "atr": 0.51,
-      "avg_volume": 3718890,
-      "screener_score": 0.379
+      "screener_score": 0.4324
     },
     {
       "symbol": "U",
-      "price": 53.17,
-      "gap_pct": 3.6,
+      "price": 53.35,
+      "gap_pct": 3.96,
       "rvol": 0.0,
       "pre_market_rvol": 0.0,
       "pre_market_volume": 0,
       "atr": 2.93,
       "avg_volume": 14255235,
+      "screener_score": 0.3886
+    },
+    {
+      "symbol": "SMCI",
+      "price": 24.72,
+      "gap_pct": 3.95,
+      "rvol": 0.0,
+      "pre_market_rvol": 0.0,
+      "pre_market_volume": 0,
+      "atr": 2.35,
+      "avg_volume": 49228795,
+      "screener_score": 0.3882
+    },
+    {
+      "symbol": "LI",
+      "price": 11.84,
+      "gap_pct": -4.59,
+      "rvol": 0.0,
+      "pre_market_rvol": 0.0,
+      "pre_market_volume": 0,
+      "atr": 0.51,
+      "avg_volume": 3718890,
       "screener_score": 0.376
     },
     {
       "symbol": "RIOT",
-      "price": 19.33,
-      "gap_pct": 2.66,
+      "price": 19.35,
+      "gap_pct": 2.76,
       "rvol": 0.0,
       "pre_market_rvol": 0.0,
       "pre_market_volume": 0,
       "atr": 1.62,
       "avg_volume": 29667215,
-      "screener_score": 0.3431
+      "screener_score": 0.3466
     },
     {
       "symbol": "AFRM",
@@ -92,6 +92,17 @@
       "screener_score": 0.3389
     },
     {
+      "symbol": "RBLX",
+      "price": 57.81,
+      "gap_pct": 1.97,
+      "rvol": 0.0,
+      "pre_market_rvol": 0.0,
+      "pre_market_volume": 0,
+      "atr": 3.51,
+      "avg_volume": 9873840,
+      "screener_score": 0.319
+    },
+    {
       "symbol": "UPST",
       "price": 17.1,
       "gap_pct": -1.95,
@@ -101,17 +112,6 @@
       "atr": 1.06,
       "avg_volume": 5543090,
       "screener_score": 0.3182
-    },
-    {
-      "symbol": "SOFI",
-      "price": 13.74,
-      "gap_pct": 1.93,
-      "rvol": 0.0,
-      "pre_market_rvol": 0.0,
-      "pre_market_volume": 0,
-      "atr": 0.75,
-      "avg_volume": 49643930,
-      "screener_score": 0.3175
     },
     {
       "symbol": "CCL",
@@ -125,15 +125,26 @@
       "screener_score": 0.3171
     },
     {
+      "symbol": "SOFI",
+      "price": 13.73,
+      "gap_pct": 1.83,
+      "rvol": 0.0,
+      "pre_market_rvol": 0.0,
+      "pre_market_volume": 0,
+      "atr": 0.75,
+      "avg_volume": 49643930,
+      "screener_score": 0.314
+    },
+    {
       "symbol": "INTC",
-      "price": 60.1,
-      "gap_pct": 1.52,
+      "price": 60.27,
+      "gap_pct": 1.81,
       "rvol": 0.0,
       "pre_market_rvol": 0.0,
       "pre_market_volume": 0,
       "atr": 4.61,
       "avg_volume": 142149395,
-      "screener_score": 0.3032
+      "screener_score": 0.3134
     },
     {
       "symbol": "CHWY",
@@ -145,17 +156,6 @@
       "atr": 0.8,
       "avg_volume": 6677865,
       "screener_score": 0.301
-    },
-    {
-      "symbol": "RBLX",
-      "price": 57.47,
-      "gap_pct": 1.38,
-      "rvol": 0.0,
-      "pre_market_rvol": 0.0,
-      "pre_market_volume": 0,
-      "atr": 3.51,
-      "avg_volume": 9873840,
-      "screener_score": 0.2983
     },
     {
       "symbol": "TTD",

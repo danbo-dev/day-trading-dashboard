@@ -1,8 +1,609 @@
 {
-  "updated_at": "2026-12-10T03:47:32.077428+00:00",
-  "updated_at_mt": "2026-12-09 20:47 MT",
-  "market_status": "CLOSED",
+  "updated_at": "2026-12-15T10:22:51.707515+00:00",
+  "updated_at_mt": "2026-12-15 03:22 MT",
+  "market_status": "PRE-MARKET",
   "new_strong_signals": [],
-  "signal_count": 0,
-  "signals": {}
+  "signal_count": 15,
+  "signals": {
+    "LI": {
+      "symbol": "LI",
+      "price": 11.9,
+      "best_score": 4.75,
+      "best_setup": "None",
+      "launchpad": {
+        "total": 4.75,
+        "signal_label": "WEAK",
+        "vwap_points": 0.0,
+        "pdh_points": 1.5,
+        "ema_points": 1.0,
+        "volume_points": 1.5,
+        "ema_stack_points": 0.75,
+        "rationale": [
+          "\u274c Below VWAP",
+          "\u2705 Above PDH by 1.6%",
+          "\u2705 Above 9 EMA ($11.36)",
+          "\u2705 Above 20 EMA ($11.43)",
+          "\u2705 Volume drying up (RVOL 0.00x) \u2014 coiling signal",
+          "\u2796 Above 9 & 20 EMA, stack not fully confirmed"
+        ]
+      },
+      "gap_and_go": {
+        "total": 4.0,
+        "signal_label": "WEAK",
+        "gap_size_points": 2.0,
+        "gap_above_pdh_points": 2.0,
+        "pre_market_rvol_points": 0.0,
+        "vwap_hold_points": 0.0,
+        "intraday_rvol_points": 0.0,
+        "rationale": [
+          "\u2705 Gap up 3.6%",
+          "\u2705 Opened above PDH ($11.71) \u2014 prior resistance cleared",
+          "\u274c Pre-market RVOL 0.0x \u2014 weak",
+          "\u274c Below VWAP \u2014 gap may be fading",
+          "\u274c Intraday RVOL 0.0x \u2014 weak follow-through"
+        ]
+      },
+      "snapshot_timestamp": "10:22:47 UTC"
+    },
+    "ACAD": {
+      "symbol": "ACAD",
+      "price": 19.0,
+      "best_score": 6.0,
+      "best_setup": "Gap & Go",
+      "launchpad": {
+        "total": 2.25,
+        "signal_label": "WEAK",
+        "vwap_points": 0.0,
+        "pdh_points": 0.5,
+        "ema_points": 1.0,
+        "volume_points": 0.0,
+        "ema_stack_points": 0.75,
+        "rationale": [
+          "\u274c Below VWAP",
+          "\u26a0\ufe0f Extended 3.8% above PDH",
+          "\u2705 Above 9 EMA ($18.24)",
+          "\u2705 Above 20 EMA ($18.33)",
+          "\u26a0\ufe0f Elevated volume (RVOL 1060.53x) \u2014 may be moving already",
+          "\u2796 Above 9 & 20 EMA, stack not fully confirmed"
+        ]
+      },
+      "gap_and_go": {
+        "total": 6.0,
+        "signal_label": "MODERATE",
+        "gap_size_points": 3.0,
+        "gap_above_pdh_points": 2.0,
+        "pre_market_rvol_points": 0.0,
+        "vwap_hold_points": 0.0,
+        "intraday_rvol_points": 1.0,
+        "rationale": [
+          "\u2705 Gap up 6.0% \u2014 strong catalyst signal",
+          "\u2705 Opened above PDH ($18.31) \u2014 prior resistance cleared",
+          "\u274c Pre-market RVOL 0.0x \u2014 weak",
+          "\u274c Below VWAP \u2014 gap may be fading",
+          "\u2705 Intraday RVOL 1060.5x \u2014 strong follow-through"
+        ]
+      },
+      "snapshot_timestamp": "10:22:47 UTC"
+    },
+    "RBLX": {
+      "symbol": "RBLX",
+      "price": 70.53,
+      "best_score": 4.0,
+      "best_setup": "None",
+      "launchpad": {
+        "total": 4.0,
+        "signal_label": "WEAK",
+        "vwap_points": 0.0,
+        "pdh_points": 0.0,
+        "ema_points": 1.0,
+        "volume_points": 1.5,
+        "ema_stack_points": 1.5,
+        "rationale": [
+          "\u274c Below VWAP",
+          "\u274c Below PDH ($74.17)",
+          "\u2705 Above 9 EMA ($66.19)",
+          "\u2705 Above 20 EMA ($60.68)",
+          "\u2705 Volume drying up (RVOL 0.00x) \u2014 coiling signal",
+          "\u2705 Bullish EMA stack (9 > 20 > 50)"
+        ]
+      },
+      "gap_and_go": {
+        "total": 0.0,
+        "signal_label": "WEAK",
+        "gap_size_points": 0.0,
+        "gap_above_pdh_points": 0.0,
+        "pre_market_rvol_points": 0.0,
+        "vwap_hold_points": 0.0,
+        "intraday_rvol_points": 0.0,
+        "rationale": [
+          "\u274c Gap too small (1.5%)",
+          "\u274c Did not open above PDH ($74.17)",
+          "\u274c Pre-market RVOL 0.0x \u2014 weak",
+          "\u274c Below VWAP \u2014 gap may be fading",
+          "\u274c Intraday RVOL 0.0x \u2014 weak follow-through"
+        ]
+      },
+      "snapshot_timestamp": "10:22:47 UTC"
+    },
+    "AFRM": {
+      "symbol": "AFRM",
+      "price": 64.58999633789062,
+      "best_score": 2.75,
+      "best_setup": "None",
+      "launchpad": {
+        "total": 2.75,
+        "signal_label": "WEAK",
+        "vwap_points": 0.0,
+        "pdh_points": 0.0,
+        "ema_points": 2.0,
+        "volume_points": 0.0,
+        "ema_stack_points": 0.75,
+        "rationale": [
+          "\u274c Below VWAP",
+          "\u274c Below PDH ($67.12)",
+          "\u2705 Riding 9 EMA ($63.66)",
+          "\u2705 Riding 20 EMA ($63.83)",
+          "\u26a0\ufe0f Elevated volume (RVOL 338.51x) \u2014 may be moving already",
+          "\u2796 Above 9 & 20 EMA, stack not fully confirmed"
+        ]
+      },
+      "gap_and_go": {
+        "total": 2.0,
+        "signal_label": "WEAK",
+        "gap_size_points": 1.0,
+        "gap_above_pdh_points": 0.0,
+        "pre_market_rvol_points": 0.0,
+        "vwap_hold_points": 0.0,
+        "intraday_rvol_points": 1.0,
+        "rationale": [
+          "\u2796 Gap down 2.4% \u2014 modest",
+          "\u274c Did not open above PDH ($67.12)",
+          "\u274c Pre-market RVOL 0.0x \u2014 weak",
+          "\u274c Below VWAP \u2014 gap may be fading",
+          "\u2705 Intraday RVOL 338.5x \u2014 strong follow-through"
+        ]
+      },
+      "snapshot_timestamp": "10:22:47 UTC"
+    },
+    "CHWY": {
+      "symbol": "CHWY",
+      "price": 27.75,
+      "best_score": 5.5,
+      "best_setup": "Launchpad",
+      "launchpad": {
+        "total": 5.5,
+        "signal_label": "MODERATE",
+        "vwap_points": 0.0,
+        "pdh_points": 1.5,
+        "ema_points": 1.0,
+        "volume_points": 1.5,
+        "ema_stack_points": 1.5,
+        "rationale": [
+          "\u274c Below VWAP",
+          "\u2705 Above PDH by 2.0%",
+          "\u2705 Above 9 EMA ($24.10)",
+          "\u2705 Above 20 EMA ($22.57)",
+          "\u2705 Volume drying up (RVOL 0.00x) \u2014 coiling signal",
+          "\u2705 Bullish EMA stack (9 > 20 > 50)"
+        ]
+      },
+      "gap_and_go": {
+        "total": 4.0,
+        "signal_label": "WEAK",
+        "gap_size_points": 2.0,
+        "gap_above_pdh_points": 2.0,
+        "pre_market_rvol_points": 0.0,
+        "vwap_hold_points": 0.0,
+        "intraday_rvol_points": 0.0,
+        "rationale": [
+          "\u2705 Gap up 3.9%",
+          "\u2705 Opened above PDH ($27.21) \u2014 prior resistance cleared",
+          "\u274c Pre-market RVOL 0.0x \u2014 weak",
+          "\u274c Below VWAP \u2014 gap may be fading",
+          "\u274c Intraday RVOL 0.0x \u2014 weak follow-through"
+        ]
+      },
+      "snapshot_timestamp": "10:22:48 UTC"
+    },
+    "RIOT": {
+      "symbol": "RIOT",
+      "price": 16.04,
+      "best_score": 2.0,
+      "best_setup": "None",
+      "launchpad": {
+        "total": 1.5,
+        "signal_label": "WEAK",
+        "vwap_points": 0.0,
+        "pdh_points": 0.0,
+        "ema_points": 0.0,
+        "volume_points": 1.5,
+        "ema_stack_points": 0.0,
+        "rationale": [
+          "\u274c Below VWAP",
+          "\u274c Below PDH ($18.29)",
+          "\u274c Below 9 EMA ($17.57)",
+          "\u274c Below 20 EMA ($17.60)",
+          "\u2705 Volume drying up (RVOL 0.00x) \u2014 coiling signal",
+          "\u274c EMAs not in bullish alignment"
+        ]
+      },
+      "gap_and_go": {
+        "total": 2.0,
+        "signal_label": "WEAK",
+        "gap_size_points": 2.0,
+        "gap_above_pdh_points": 0.0,
+        "pre_market_rvol_points": 0.0,
+        "vwap_hold_points": 0.0,
+        "intraday_rvol_points": 0.0,
+        "rationale": [
+          "\u2705 Gap down 2.6%",
+          "\u274c Did not open above PDH ($18.29)",
+          "\u274c Pre-market RVOL 0.0x \u2014 weak",
+          "\u274c Below VWAP \u2014 gap may be fading",
+          "\u274c Intraday RVOL 0.0x \u2014 weak follow-through"
+        ]
+      },
+      "snapshot_timestamp": "10:22:48 UTC"
+    },
+    "LYFT": {
+      "symbol": "LYFT",
+      "price": 14.859999656677246,
+      "best_score": 1.0,
+      "best_setup": "None",
+      "launchpad": {
+        "total": 0.0,
+        "signal_label": "WEAK",
+        "vwap_points": 0.0,
+        "pdh_points": 0.0,
+        "ema_points": 0.0,
+        "volume_points": 0.0,
+        "ema_stack_points": 0.0,
+        "rationale": [
+          "\u274c Below VWAP",
+          "\u274c Below PDH ($15.15)",
+          "\u274c Below 9 EMA ($15.74)",
+          "\u274c Below 20 EMA ($16.26)",
+          "\u26a0\ufe0f Elevated volume (RVOL 316.99x) \u2014 may be moving already",
+          "\u274c EMAs not in bullish alignment"
+        ]
+      },
+      "gap_and_go": {
+        "total": 1.0,
+        "signal_label": "WEAK",
+        "gap_size_points": 0.0,
+        "gap_above_pdh_points": 0.0,
+        "pre_market_rvol_points": 0.0,
+        "vwap_hold_points": 0.0,
+        "intraday_rvol_points": 1.0,
+        "rationale": [
+          "\u274c Gap too small (0.4%)",
+          "\u274c Did not open above PDH ($15.15)",
+          "\u274c Pre-market RVOL 0.0x \u2014 weak",
+          "\u274c Below VWAP \u2014 gap may be fading",
+          "\u2705 Intraday RVOL 317.0x \u2014 strong follow-through"
+        ]
+      },
+      "snapshot_timestamp": "10:22:48 UTC"
+    },
+    "HOOD": {
+      "symbol": "HOOD",
+      "price": 66.39,
+      "best_score": 1.5,
+      "best_setup": "None",
+      "launchpad": {
+        "total": 1.5,
+        "signal_label": "WEAK",
+        "vwap_points": 0.0,
+        "pdh_points": 0.0,
+        "ema_points": 0.0,
+        "volume_points": 1.5,
+        "ema_stack_points": 0.0,
+        "rationale": [
+          "\u274c Below VWAP",
+          "\u274c Below PDH ($68.69)",
+          "\u274c Below 9 EMA ($69.44)",
+          "\u274c Below 20 EMA ($72.03)",
+          "\u2705 Volume drying up (RVOL 0.00x) \u2014 coiling signal",
+          "\u274c EMAs not in bullish alignment"
+        ]
+      },
+      "gap_and_go": {
+        "total": 0.0,
+        "signal_label": "WEAK",
+        "gap_size_points": 0.0,
+        "gap_above_pdh_points": 0.0,
+        "pre_market_rvol_points": 0.0,
+        "vwap_hold_points": 0.0,
+        "intraday_rvol_points": 0.0,
+        "rationale": [
+          "\u274c Gap too small (1.1%)",
+          "\u274c Did not open above PDH ($68.69)",
+          "\u274c Pre-market RVOL 0.0x \u2014 weak",
+          "\u274c Below VWAP \u2014 gap may be fading",
+          "\u274c Intraday RVOL 0.0x \u2014 weak follow-through"
+        ]
+      },
+      "snapshot_timestamp": "10:22:49 UTC"
+    },
+    "DVN": {
+      "symbol": "DVN",
+      "price": 40.5,
+      "best_score": 1.0,
+      "best_setup": "None",
+      "launchpad": {
+        "total": 0.0,
+        "signal_label": "WEAK",
+        "vwap_points": 0.0,
+        "pdh_points": 0.0,
+        "ema_points": 0.0,
+        "volume_points": 0.0,
+        "ema_stack_points": 0.0,
+        "rationale": [
+          "\u274c Below VWAP",
+          "\u274c Below PDH ($41.58)",
+          "\u274c Below 9 EMA ($42.41)",
+          "\u274c Below 20 EMA ($43.24)",
+          "\u26a0\ufe0f Elevated volume (RVOL 477.37x) \u2014 may be moving already",
+          "\u274c EMAs not in bullish alignment"
+        ]
+      },
+      "gap_and_go": {
+        "total": 1.0,
+        "signal_label": "WEAK",
+        "gap_size_points": 0.0,
+        "gap_above_pdh_points": 0.0,
+        "pre_market_rvol_points": 0.0,
+        "vwap_hold_points": 0.0,
+        "intraday_rvol_points": 1.0,
+        "rationale": [
+          "\u274c Gap too small (1.0%)",
+          "\u274c Did not open above PDH ($41.58)",
+          "\u274c Pre-market RVOL 0.0x \u2014 weak",
+          "\u274c Below VWAP \u2014 gap may be fading",
+          "\u2705 Intraday RVOL 477.4x \u2014 strong follow-through"
+        ]
+      },
+      "snapshot_timestamp": "10:22:49 UTC"
+    },
+    "TTD": {
+      "symbol": "TTD",
+      "price": 14.7762,
+      "best_score": 4.0,
+      "best_setup": "None",
+      "launchpad": {
+        "total": 4.0,
+        "signal_label": "WEAK",
+        "vwap_points": 0.0,
+        "pdh_points": 0.0,
+        "ema_points": 1.0,
+        "volume_points": 1.5,
+        "ema_stack_points": 1.5,
+        "rationale": [
+          "\u274c Below VWAP",
+          "\u274c Below PDH ($15.06)",
+          "\u274c Below 9 EMA ($14.78)",
+          "\u2705 Riding 20 EMA ($14.59)",
+          "\u2705 Volume drying up (RVOL 0.00x) \u2014 coiling signal",
+          "\u2705 Bullish EMA stack (9 > 20 > 50)"
+        ]
+      },
+      "gap_and_go": {
+        "total": 0.0,
+        "signal_label": "WEAK",
+        "gap_size_points": 0.0,
+        "gap_above_pdh_points": 0.0,
+        "pre_market_rvol_points": 0.0,
+        "vwap_hold_points": 0.0,
+        "intraday_rvol_points": 0.0,
+        "rationale": [
+          "\u274c Gap too small (0.6%)",
+          "\u274c Did not open above PDH ($15.06)",
+          "\u274c Pre-market RVOL 0.0x \u2014 weak",
+          "\u274c Below VWAP \u2014 gap may be fading",
+          "\u274c Intraday RVOL 0.0x \u2014 weak follow-through"
+        ]
+      },
+      "snapshot_timestamp": "10:22:49 UTC"
+    },
+    "RARE": {
+      "symbol": "RARE",
+      "price": 18.40999984741211,
+      "best_score": 3.0,
+      "best_setup": "None",
+      "launchpad": {
+        "total": 2.5,
+        "signal_label": "WEAK",
+        "vwap_points": 0.0,
+        "pdh_points": 0.0,
+        "ema_points": 1.0,
+        "volume_points": 0.0,
+        "ema_stack_points": 1.5,
+        "rationale": [
+          "\u274c Below VWAP",
+          "\u274c Below PDH ($19.41)",
+          "\u274c Below 9 EMA ($18.71)",
+          "\u2705 Riding 20 EMA ($18.17)",
+          "\u26a0\ufe0f Elevated volume (RVOL 380.67x) \u2014 may be moving already",
+          "\u2705 Bullish EMA stack (9 > 20 > 50)"
+        ]
+      },
+      "gap_and_go": {
+        "total": 3.0,
+        "signal_label": "WEAK",
+        "gap_size_points": 2.0,
+        "gap_above_pdh_points": 0.0,
+        "pre_market_rvol_points": 0.0,
+        "vwap_hold_points": 0.0,
+        "intraday_rvol_points": 1.0,
+        "rationale": [
+          "\u2705 Gap down 2.9%",
+          "\u274c Did not open above PDH ($19.41)",
+          "\u274c Pre-market RVOL 0.0x \u2014 weak",
+          "\u274c Below VWAP \u2014 gap may be fading",
+          "\u2705 Intraday RVOL 380.7x \u2014 strong follow-through"
+        ]
+      },
+      "snapshot_timestamp": "10:22:50 UTC"
+    },
+    "HAL": {
+      "symbol": "HAL",
+      "price": 27.04,
+      "best_score": 2.0,
+      "best_setup": "None",
+      "launchpad": {
+        "total": 1.5,
+        "signal_label": "WEAK",
+        "vwap_points": 0.0,
+        "pdh_points": 0.0,
+        "ema_points": 0.0,
+        "volume_points": 1.5,
+        "ema_stack_points": 0.0,
+        "rationale": [
+          "\u274c Below VWAP",
+          "\u274c Below PDH ($29.13)",
+          "\u274c Below 9 EMA ($29.89)",
+          "\u274c Below 20 EMA ($30.93)",
+          "\u2705 Volume drying up (RVOL 0.00x) \u2014 coiling signal",
+          "\u274c EMAs not in bullish alignment"
+        ]
+      },
+      "gap_and_go": {
+        "total": 2.0,
+        "signal_label": "WEAK",
+        "gap_size_points": 2.0,
+        "gap_above_pdh_points": 0.0,
+        "pre_market_rvol_points": 0.0,
+        "vwap_hold_points": 0.0,
+        "intraday_rvol_points": 0.0,
+        "rationale": [
+          "\u2705 Gap down 2.8%",
+          "\u274c Did not open above PDH ($29.13)",
+          "\u274c Pre-market RVOL 0.0x \u2014 weak",
+          "\u274c Below VWAP \u2014 gap may be fading",
+          "\u274c Intraday RVOL 0.0x \u2014 weak follow-through"
+        ]
+      },
+      "snapshot_timestamp": "10:22:50 UTC"
+    },
+    "CCL": {
+      "symbol": "CCL",
+      "price": 28.420000076293945,
+      "best_score": 3.0,
+      "best_setup": "None",
+      "launchpad": {
+        "total": 1.5,
+        "signal_label": "WEAK",
+        "vwap_points": 0.0,
+        "pdh_points": 0.0,
+        "ema_points": 0.0,
+        "volume_points": 0.0,
+        "ema_stack_points": 1.5,
+        "rationale": [
+          "\u274c Below VWAP",
+          "\u274c Below PDH ($30.52)",
+          "\u274c Below 9 EMA ($28.99)",
+          "\u274c Below 20 EMA ($28.84)",
+          "\u26a0\ufe0f Elevated volume (RVOL 402.54x) \u2014 may be moving already",
+          "\u2705 Bullish EMA stack (9 > 20 > 50)"
+        ]
+      },
+      "gap_and_go": {
+        "total": 3.0,
+        "signal_label": "WEAK",
+        "gap_size_points": 2.0,
+        "gap_above_pdh_points": 0.0,
+        "pre_market_rvol_points": 0.0,
+        "vwap_hold_points": 0.0,
+        "intraday_rvol_points": 1.0,
+        "rationale": [
+          "\u2705 Gap down 3.5%",
+          "\u274c Did not open above PDH ($30.52)",
+          "\u274c Pre-market RVOL 0.0x \u2014 weak",
+          "\u274c Below VWAP \u2014 gap may be fading",
+          "\u2705 Intraday RVOL 402.5x \u2014 strong follow-through"
+        ]
+      },
+      "snapshot_timestamp": "10:22:51 UTC"
+    },
+    "SRPT": {
+      "symbol": "SRPT",
+      "price": 12.970000267028809,
+      "best_score": 4.0,
+      "best_setup": "None",
+      "launchpad": {
+        "total": 0.0,
+        "signal_label": "WEAK",
+        "vwap_points": 0.0,
+        "pdh_points": 0.0,
+        "ema_points": 0.0,
+        "volume_points": 0.0,
+        "ema_stack_points": 0.0,
+        "rationale": [
+          "\u274c Below VWAP",
+          "\u274c Below PDH ($14.43)",
+          "\u274c Below 9 EMA ($14.22)",
+          "\u274c Below 20 EMA ($14.86)",
+          "\u26a0\ufe0f Elevated volume (RVOL 715.57x) \u2014 may be moving already",
+          "\u274c EMAs not in bullish alignment"
+        ]
+      },
+      "gap_and_go": {
+        "total": 4.0,
+        "signal_label": "WEAK",
+        "gap_size_points": 3.0,
+        "gap_above_pdh_points": 0.0,
+        "pre_market_rvol_points": 0.0,
+        "vwap_hold_points": 0.0,
+        "intraday_rvol_points": 1.0,
+        "rationale": [
+          "\u2705 Gap down 7.5% \u2014 strong catalyst signal",
+          "\u274c Did not open above PDH ($14.43)",
+          "\u274c Pre-market RVOL 0.0x \u2014 weak",
+          "\u274c Below VWAP \u2014 gap may be fading",
+          "\u2705 Intraday RVOL 715.6x \u2014 strong follow-through"
+        ]
+      },
+      "snapshot_timestamp": "10:22:51 UTC"
+    },
+    "OXY": {
+      "symbol": "OXY",
+      "price": 49.19,
+      "best_score": 1.5,
+      "best_setup": "None",
+      "launchpad": {
+        "total": 1.5,
+        "signal_label": "WEAK",
+        "vwap_points": 0.0,
+        "pdh_points": 0.0,
+        "ema_points": 0.0,
+        "volume_points": 1.5,
+        "ema_stack_points": 0.0,
+        "rationale": [
+          "\u274c Below VWAP",
+          "\u274c Below PDH ($50.58)",
+          "\u274c Below 9 EMA ($52.45)",
+          "\u274c Below 20 EMA ($53.98)",
+          "\u2705 Volume drying up (RVOL 0.00x) \u2014 coiling signal",
+          "\u274c EMAs not in bullish alignment"
+        ]
+      },
+      "gap_and_go": {
+        "total": 1.0,
+        "signal_label": "WEAK",
+        "gap_size_points": 1.0,
+        "gap_above_pdh_points": 0.0,
+        "pre_market_rvol_points": 0.0,
+        "vwap_hold_points": 0.0,
+        "intraday_rvol_points": 0.0,
+        "rationale": [
+          "\u2796 Gap down 1.8% \u2014 modest",
+          "\u274c Did not open above PDH ($50.58)",
+          "\u274c Pre-market RVOL 0.0x \u2014 weak",
+          "\u274c Below VWAP \u2014 gap may be fading",
+          "\u274c Intraday RVOL 0.0x \u2014 weak follow-through"
+        ]
+      },
+      "snapshot_timestamp": "10:22:51 UTC"
+    }
+  }
 }

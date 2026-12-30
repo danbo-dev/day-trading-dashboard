@@ -1,13 +1,13 @@
 {
-  "generated_at": "2026-12-30T20:01:57.749420Z",
-  "generated_at_mt": "2026-12-30 13:01 MT",
+  "generated_at": "2026-12-30T20:30:49.050990Z",
+  "generated_at_mt": "2026-12-30 13:30 MT",
   "count": 15,
   "tickers": [
     {
       "symbol": "MSTR",
-      "price": 62.29,
+      "price": 62.38,
       "gap_pct": 2.6,
-      "rvol": 0.59,
+      "rvol": 0.57,
       "pre_market_rvol": 0.0,
       "pre_market_volume": 0,
       "atr": 4.23,
@@ -16,9 +16,9 @@
     },
     {
       "symbol": "RIOT",
-      "price": 16.85,
+      "price": 16.86,
       "gap_pct": 0.95,
-      "rvol": 0.64,
+      "rvol": 0.65,
       "pre_market_rvol": 0.0,
       "pre_market_volume": 0,
       "atr": 1.16,
@@ -27,7 +27,7 @@
     },
     {
       "symbol": "SMCI",
-      "price": 25.99,
+      "price": 26.04,
       "gap_pct": 0.72,
       "rvol": 0.41,
       "pre_market_rvol": 0.0,
@@ -38,9 +38,9 @@
     },
     {
       "symbol": "U",
-      "price": 52.92,
+      "price": 52.96,
       "gap_pct": 0.63,
-      "rvol": 0.4,
+      "rvol": 0.41,
       "pre_market_rvol": 0.0,
       "pre_market_volume": 0,
       "atr": 2.92,
@@ -60,9 +60,9 @@
     },
     {
       "symbol": "INTC",
-      "price": 56.44,
+      "price": 56.72,
       "gap_pct": 0.52,
-      "rvol": 0.47,
+      "rvol": 0.48,
       "pre_market_rvol": 0.0,
       "pre_market_volume": 0,
       "atr": 2.95,
@@ -70,21 +70,10 @@
       "screener_score": 0.2682
     },
     {
-      "symbol": "CHWY",
-      "price": 25.77,
-      "gap_pct": 0.73,
-      "rvol": 0.79,
-      "pre_market_rvol": 0.0,
-      "pre_market_volume": 0,
-      "atr": 1.24,
-      "avg_volume": 12199305,
-      "screener_score": 0.2661
-    },
-    {
       "symbol": "UPST",
-      "price": 16.86,
+      "price": 16.91,
       "gap_pct": 0.46,
-      "rvol": 0.71,
+      "rvol": 0.7,
       "pre_market_rvol": 0.0,
       "pre_market_volume": 0,
       "atr": 0.85,
@@ -92,21 +81,21 @@
       "screener_score": 0.2661
     },
     {
-      "symbol": "PINS",
-      "price": 19.59,
-      "gap_pct": -1.33,
-      "rvol": 0.76,
+      "symbol": "CHWY",
+      "price": 25.78,
+      "gap_pct": 0.73,
+      "rvol": 1.0,
       "pre_market_rvol": 0.0,
       "pre_market_volume": 0,
-      "atr": 0.82,
-      "avg_volume": 12421620,
-      "screener_score": 0.2558
+      "atr": 1.24,
+      "avg_volume": 12199305,
+      "screener_score": 0.266
     },
     {
       "symbol": "RIVN",
-      "price": 12.6,
+      "price": 12.64,
       "gap_pct": 0.16,
-      "rvol": 0.65,
+      "rvol": 0.67,
       "pre_market_rvol": 0.0,
       "pre_market_volume": 0,
       "atr": 0.64,
@@ -114,10 +103,21 @@
       "screener_score": 0.2556
     },
     {
+      "symbol": "PINS",
+      "price": 19.68,
+      "gap_pct": -1.33,
+      "rvol": 1.1,
+      "pre_market_rvol": 0.0,
+      "pre_market_volume": 0,
+      "atr": 0.82,
+      "avg_volume": 12421620,
+      "screener_score": 0.2549
+    },
+    {
       "symbol": "RVLV",
-      "price": 18.76,
+      "price": 18.83,
       "gap_pct": 0.0,
-      "rvol": 0.73,
+      "rvol": 0.79,
       "pre_market_rvol": 0.0,
       "pre_market_volume": 0,
       "atr": 1.12,
@@ -125,48 +125,48 @@
       "screener_score": 0.25
     },
     {
-      "symbol": "SRPT",
-      "price": 13.61,
-      "gap_pct": 0.22,
-      "rvol": 0.84,
-      "pre_market_rvol": 0.0,
-      "pre_market_volume": 0,
-      "atr": 0.64,
-      "avg_volume": 2615720,
-      "screener_score": 0.2428
-    },
-    {
       "symbol": "TTD",
-      "price": 14.15,
+      "price": 14.2,
       "gap_pct": 0.07,
       "rvol": 0.38,
       "pre_market_rvol": 0.0,
       "pre_market_volume": 0,
       "atr": 0.68,
       "avg_volume": 14624865,
-      "screener_score": 0.2427
+      "screener_score": 0.2419
+    },
+    {
+      "symbol": "SRPT",
+      "price": 13.67,
+      "gap_pct": 0.22,
+      "rvol": 0.83,
+      "pre_market_rvol": 0.0,
+      "pre_market_volume": 0,
+      "atr": 0.64,
+      "avg_volume": 2615720,
+      "screener_score": 0.2418
+    },
+    {
+      "symbol": "ETSY",
+      "price": 69.75,
+      "gap_pct": 0.0,
+      "rvol": 1.18,
+      "pre_market_rvol": 0.0,
+      "pre_market_volume": 0,
+      "atr": 3.28,
+      "avg_volume": 2605790,
+      "screener_score": 0.2351
     },
     {
       "symbol": "GTLB",
-      "price": 54.18,
+      "price": 54.21,
       "gap_pct": 1.05,
-      "rvol": 0.38,
+      "rvol": 0.37,
       "pre_market_rvol": 0.0,
       "pre_market_volume": 0,
       "atr": 2.13,
       "avg_volume": 4221920,
-      "screener_score": 0.2333
-    },
-    {
-      "symbol": "ETSY",
-      "price": 70.0,
-      "gap_pct": 0.0,
-      "rvol": 0.71,
-      "pre_market_rvol": 0.0,
-      "pre_market_volume": 0,
-      "atr": 3.26,
-      "avg_volume": 2605790,
-      "screener_score": 0.2329
+      "screener_score": 0.2332
     }
   ]
 }
